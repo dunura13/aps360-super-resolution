@@ -1,0 +1,14 @@
+{
+  "seed": 360,
+  "scale": 2,
+  "train_patch": 48,
+  "eval_patch": 128,
+  "patches_per_image": 16,
+  "batch_size": 16,
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "models": ["srcnn", "residual2", "residual4"],
+  "border": 2,
+  "noise_sigma": 0.0196078431372549,
+  "jpeg_quality": 60
+}
