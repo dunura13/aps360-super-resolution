@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/
+runs/
+*.zip
+*.pt
+*.npz
+.ipynb_checkpoints/
+configs/colab.json
