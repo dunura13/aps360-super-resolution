@@ -1,4 +1,4 @@
-"""SRCNN and residual convolutional networks for 2x image super-resolution."""
+"""Original small PyTorch implementations; no pretrained model weights."""
 from torch import nn
 from torch.nn import functional as F
 

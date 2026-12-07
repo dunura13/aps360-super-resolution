@@ -1,0 +1,14 @@
+{
+  "seed": 360,
+  "train_patch": 48,
+  "eval_patch": 128,
+  "patches_per_image": 16,
+  "batch_size": 16,
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "border": 2,
+  "noise_sigma": 0.0196078431372549,
+  "jpeg_quality": 60,
+  "training_noise_std_255": [2, 15],
+  "training_jpeg_quality": [35, 90]
+}
